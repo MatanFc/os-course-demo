@@ -1,0 +1,4 @@
+[false] exit 1
+[./tests/helpers/exit_with.sh] exit 3
+[true] exit 0
+summary: 3 run, 2 failed

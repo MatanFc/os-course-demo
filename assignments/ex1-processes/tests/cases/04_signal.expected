@@ -1,0 +1,4 @@
+[./tests/helpers/self_kill.sh] signal 9
+after
+[echo] exit 0
+summary: 2 run, 1 failed

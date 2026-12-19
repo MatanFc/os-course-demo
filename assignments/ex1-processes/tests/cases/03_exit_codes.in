@@ -1,0 +1,3 @@
+false
+./tests/helpers/exit_with.sh 3
+true

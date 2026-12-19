@@ -1,0 +1,7 @@
+one
+[echo] exit 0
+two
+[echo] exit 0
+three
+[echo] exit 0
+summary: 3 run, 0 failed

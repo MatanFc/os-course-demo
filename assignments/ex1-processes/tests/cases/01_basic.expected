@@ -1,0 +1,4 @@
+hello
+[echo] exit 0
+[true] exit 0
+summary: 2 run, 0 failed

@@ -1,0 +1,4 @@
+[no_such_command_xyz] exit 127
+still here
+[echo] exit 0
+summary: 2 run, 1 failed

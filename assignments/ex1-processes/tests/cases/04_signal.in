@@ -1,0 +1,2 @@
+./tests/helpers/self_kill.sh
+echo after
