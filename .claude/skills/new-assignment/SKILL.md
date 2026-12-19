@@ -27,5 +27,9 @@ Follow the conventions in CLAUDE.md. Work in this order:
 8. **Verify.** From the assignment folder run `make test`, `make check`, and
    `make test SRC=handout/skeleton/<file>.c` (the skeleton must compile; its tests may fail).
    Do not finish while the solution fails any test or `make check` reports anything.
-9. **Report** in a short summary: estimated student hours, topics covered, and any requirement
-   you think students could read in two ways.
+9. **Test the handout on a "student".** Copy only the new `handout/` folder to a fresh temporary
+   folder (`mktemp -d`), then delegate to the `student-simulator` subagent with that folder's path.
+   Fix every *blocking* ambiguity it reports in `handout/README.md` (and in the tests, if the fix
+   changes behaviour), then run step 8 again.
+10. **Report** in a short summary: estimated student hours, topics covered, the ambiguities the
+    simulator found and how you resolved them.
