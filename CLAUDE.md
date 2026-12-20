@@ -39,6 +39,11 @@ make / make test / make check          from the repo root: all assignments
 make test SRC=<file.c>                 inside an assignment: test any source file
 ```
 
+## Department plugin
+Creating assignments, grading and the student simulator come from the department's `cs-teaching`
+plugin (`/cs-teaching:new-assignment`, `/cs-teaching:grade`). This file holds only what is
+specific to this course.
+
 ## Grading
 Submissions live in `submissions/<exN>/<student_id>/`. They are read-only: never edit, move or
 "fix" a submission. Feedback to students is written in Hebrew.
